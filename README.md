@@ -1,7 +1,4 @@
 # Movie Website (Full-Stack)
-**Student:** Baldauren Zaman
-
-**Group:** SE-2421
 
 ## Project overview
 Movie Website with authentication and reviews.
@@ -76,3 +73,6 @@ DELETE /api/reviews/:id
 **Public list by movie:**
 
 GET /api/reviews/movie/:tmdbId
+
+## Deployed link
+https://webback-final-movie.onrender.com
