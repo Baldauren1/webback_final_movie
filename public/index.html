@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head><title>Movie Website</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header>
+  <h1>🎬 Movie Website</h1>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<div class="container">
+  <input id="search" placeholder="Search movie..." />
+  <button onclick="searchMovie()">Search</button>
+  <div id="movies" class="card-grid"></div>
+</div>
+
+<h2>My reviews</h2>
+<div id="myReviewsHome" class="review-list"></div>
+
+<script src="js/movies.js"></script>
+</body>
+</html>

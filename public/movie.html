@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head><title>Movie</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+
+<header>
+  <h1><a href="index.html" style="color:#e5e7eb;text-decoration:none;">🎬 Movie Website</a></h1>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<div class="container">
+  <div id="movieInfo"></div>
+
+  <h2>Trailer</h2>
+  <iframe id="trailer" width="100%" height="420" allowfullscreen></iframe>
+
+  <h2>Your review</h2>
+  <input id="rating" type="number" min="1" max="10" placeholder="Rating (1-10)" />
+  <textarea id="comment" placeholder="Comment..."></textarea>
+  <button onclick="saveReview()">Save review</button>
+
+  <h2>My reviews</h2>
+  <div id="myReviews" class="review-list"></div>
+
+  <h2>All reviews</h2>
+  <div id="ratingSummary" class="review-summary"></div>
+  <div id="allReviews" class="review-list"></div>
+</div>
+
+<script src="js/moviePage.js"></script>
+</body>
+</html>
